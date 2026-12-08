@@ -23,4 +23,4 @@ Then check whether the hit sits on ad text before a create or update call.
 > Validate length before the API call. If any headline, description or path is over its limit, fail with an error that names each item and its length, and leave the rewrite to the writer (human or agent). Write templates that fit; if a generated line overflows, drop it rather than cut it. Note that Google counts some wide characters (such as CJK) as two.
 
 ## Fixed in
-None merged yet.
+- [Autohive-AI/autohive-integrations #599](https://github.com/Autohive-AI/autohive-integrations/pull/599) (merged 2026-12-07): over-limit RSA headlines, descriptions and paths are rejected with every failing field listed, instead of being cut to fit; wide characters count as two and dynamic text such as keyword insertion is left alone
