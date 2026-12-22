@@ -29,3 +29,4 @@ Then check whether anything splits brand/non-brand (campaign name or a brand key
 - [davepoon/buildwithclaude #221](https://github.com/davepoon/buildwithclaude/pull/221) (merged 2026-07-06)
 - [OpenClaudia/openclaudia-skills #11](https://github.com/OpenClaudia/openclaudia-skills/pull/11) (merged 2026-09-11)
 - [coreyhaines31/marketingskills #401](https://github.com/coreyhaines31/marketingskills/pull/401) (merged 2026-10-03)
+- [davepoon/buildwithclaude #990](https://github.com/davepoon/buildwithclaude/pull/990) (merged 2026-12-11): the claude-ops marketing optimizer reports blended ROAS as a top-line number only and bases budget shifts on segmented ROAS
