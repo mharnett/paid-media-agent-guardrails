@@ -25,3 +25,4 @@ Then check whether the decision step uses a multi-period baseline.
 
 ## Fixed in
 - [coreyhaines31/marketingskills #945](https://github.com/coreyhaines31/marketingskills/pull/945) (merged 2026-11-09)
+- [davepoon/buildwithclaude #990](https://github.com/davepoon/buildwithclaude/pull/990) (merged 2026-12-11): the claude-ops marketing optimizer treats its 7-day pull as a pacing read and checks at least 6 weeks of trend before shifting budget

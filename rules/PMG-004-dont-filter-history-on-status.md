@@ -24,3 +24,4 @@ Then check the hits for metrics in the same query.
 ## Fixed in
 - [kLOsk/adloop #128](https://github.com/kLOsk/adloop/pull/128) (merged 2026-11-08)
 - [googleads/google-ads-mcp #146](https://github.com/googleads/google-ads-mcp/pull/146) (merged 2026-11-10): a hint in the official Google Ads MCP's search tool description
+- [davepoon/buildwithclaude #990](https://github.com/davepoon/buildwithclaude/pull/990) (merged 2026-12-11): the claude-ops marketing optimizer's GAQL pull no longer filters on campaign.status
