@@ -22,4 +22,4 @@ Then check whether the hit uses Ad Strength as a goal, a KPI or a reason to chan
 > Use Ad Strength as a checklist for asset variety, not as a goal. Judge copy on impression-weighted CTR and conversion rate against the other ads in the same ad group, over a window long enough to be past noise.
 
 ## Fixed in
-None merged yet. Open: [msitarzewski/agency-agents #1232](https://github.com/msitarzewski/agency-agents/pull/1232).
+- [msitarzewski/agency-agents #1232](https://github.com/msitarzewski/agency-agents/pull/1232) (merged 2026-12-22): the paid media creative strategist judges new RSAs on impression-weighted CTR and conversion rate, not Ad Strength
