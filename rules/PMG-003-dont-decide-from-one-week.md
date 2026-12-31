@@ -26,3 +26,4 @@ Then check whether the decision step uses a multi-period baseline.
 ## Fixed in
 - [coreyhaines31/marketingskills #945](https://github.com/coreyhaines31/marketingskills/pull/945) (merged 2026-11-09)
 - [davepoon/buildwithclaude #990](https://github.com/davepoon/buildwithclaude/pull/990) (merged 2026-12-11): the claude-ops marketing optimizer treats its 7-day pull as a pacing read and checks at least 6 weeks of trend before shifting budget
+- [alirezarezvani/claude-skills #1216](https://github.com/alirezarezvani/claude-skills/pull/1216) (landed 2026-12-31 through batch PR [#1242](https://github.com/alirezarezvani/claude-skills/pull/1242), released in v2.14.21): the paid ads ROAS calculator asks for 6+ weeks of confirmation before a pause or a budget increase
